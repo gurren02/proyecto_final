@@ -1,0 +1,914 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PROYECTO FINAL</title>
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="movil.css">
+    <script src="https://code.jquery.com/jquery-4.0.0.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/ResponsiveSlides.js/1.55/responsiveslides.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/fancybox/fancybox.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/fancybox/fancybox.umd.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"></script>
+</head>
+
+<body>
+    <header id="subir">
+        <div class="fondo_amarillo">
+            <div class="barra_contacto ancho margen">
+                <ul class="lista_redes">
+                    <li><a href="#"><i class="fa-brands fa-facebook"></i></a></li>
+                    <li><a href="#"><i class="fa-brands fa-square-behance"></i></a></li>
+                    <li><a href="#"><i class="fa-brands fa-pinterest"></i></a></li>
+                    <li><a href="#"><i class="fa-brands fa-square-linkedin"></i></a></li>
+                    <li><a href="#"><i class="fa-regular fa-calendar-check"></i> Plumbing Service 24/7</a></li>
+                </ul>
+                <ul class="lista_contacto">
+                    <li><a href="#"><i class="fa-solid fa-phone-volume"></i> +088(134)698 213</a></li>
+                    <li><a href="#"><i class="fa-regular fa-envelope-open"></i> info@gmail.com</a></li>
+                    <li><a href="#"><i class="fa-regular fa-clock"></i> open: 8.00am - 5.00pm</a></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+    <nav class="barra_navegacion">
+        <figure class="navegacion_logo">
+            <img src="imagenes/logo.png" alt="">
+        </figure>
+        <i class="icono_menu fa-solid fa-bars" id="iconomenu"></i>
+        <ul class="navegacion_lista" id="cajamenu">
+            <li><a href="#portada">Home</a></li>
+            <li><a href="#formulario">About</a></li>
+            <li><a href="#soluciones">Service</a></li>
+            <li><a href="#proyectos">Project</a></li>
+            <li><a href="#blog">Blog</a></li>
+            <li><a href="#expertos">Team</a></li>
+            <li><a href="#piepagina">Contact</a></li>
+            <li><a href="#" class="btn_buscar"><i class="fa-solid fa-magnifying-glass"></i></a></li>
+        </ul>
+    </nav>
+    <a href="#subir" class="btn_subir wow animate__animated animate__backInLeft"><i
+            class="fa-solid fa-circle-arrow-up"></i></a>
+    <main>
+        <section class="contenedor_portada" id="portada">
+            <div class="callbacks_container">
+                <ul class="rslides" id="slider_portada">
+                    <li>
+                        <img src="imagenes/proyectos_foto1.jpg" alt="">
+                        <div class="filtro_portada">
+                            <h3>10 YEARS OF EXCELLENCE</h3>
+                            <h1>Expert Pipeline Repair &amp; Maintenance</h1>
+                            <p>Ensuring your commercial and residential pipelines flow perfectly. We provide durable
+                                solutions
+                                for every leak and clog.</p>
+                            <a href="#soluciones" class="btn_portada">Our Services</a>
+                        </div>
+                    </li>
+                    <li>
+                        <img src="imagenes/fondo_slide2.jpg" alt="">
+                        <div class="filtro_portada">
+                            <h3>AVAILABLE 24/7</h3>
+                            <h1>Emergency Plumbing You Can Trust</h1>
+                            <p>Plumbing disasters don't wait for business hours. Our rapid-response team is ready
+                                whenever
+                                you
+                                need us most.</p>
+                            <a href="#" class="btn_portada" id="boton_modal4">Request Emergency Help</a>
+                        </div>
+                    </li>
+                    <li>
+                        <img src="imagenes/fondo_soporte.jpg" alt="">
+                        <div class="filtro_portada">
+                            <h3>RESIDENTIAL SPECIALISTS</h3>
+                            <h1>Premium Waterline Installations</h1>
+                            <p>Upgrading your home's water system? Get professional installation with the highest
+                                quality materials.</p>
+                            <a href="#" class="btn_portada" id="boton_modal3">Get A Free Quote</a>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="contenedor_formulario ancho " id="formulario">
+            <article class="formulario_texto">
+                <div class="texto_compania wow animate__animated animate__fadeInLeft">
+                    <div class="barra_negra"></div>
+                    <h3>ABOUT OUR COMPANY</h3>
+                </div>
+                <br>
+                <h2 class="wow animate__animated animate__fadeInLeft">Providing Expertise
+                    <span>Plumbing</span> Solutions for
+                    Modern Homes
+                </h2>
+                <br>
+                <p class="texto_formulario1">We are dedicated to providing fast, reliable, and professional plumbing
+                    services. Whether it's a small leak or a major installation, our expert team
+                    ensures your home's plumbing stays in perfect condition.</p>
+                <br>
+                <p class="texto_formulario2">With over 15 years of experience, we have become the most trusted name in
+                    the industry. We use advanced technology to detect leaks and provide long-
+                    lasting repairs, ensuring 100% satisfaction for every customer we serve.</p>
+                <a href="#" class="btn_leer">READ MORE</a>
+            </article>
+            <article class="formulario_datos wow animate__animated animate__fadeIn">
+                <form action="#" method="post" class="formulario_contacto" id="form_contacto" novalidate>
+                    <h2>Get A Free Quote</h2>
+                    <br>
+                    <div class="formulario_fila">
+                        <input type="text" id="nombre" name="nombre" placeholder="Your Name" required>
+                        <input type="email" id="correo" name="correo" placeholder="Email Address" required>
+                    </div>
+                    <div class="formulario_fila">
+                        <input type="tel" id="telefono" name="telefono" placeholder="Phone Number" required>
+                        <input type="date" id="fecha" name="fecha" required>
+                    </div>
+                    <textarea id="mensaje" name="mensaje" rows="5" placeholder="Describe your plumbing issue..."
+                        required></textarea>
+                    <button type="submit" class="btn_enviar">SEND REQUEST</button>
+                </form>
+            </article>
+        </section>
+
+        <section class="contenedor_caracteristicas">
+            <div class="contenedor_titulo ancho margen centrar wow animate__animated animate__fadeInDown">
+                <h3>FEATURE</h3>
+                <h2>Our <span>Features</span></h2>
+                <br>
+                <p>We provide comprehensive plumbing solutions with a focus on reliability and long-
+                    term durability. Our expert team is equipped to handle any challenge, big or small.</p>
+            </div>
+            <div class="caracteristicas_tarjetas ancho">
+                <article class="tarjeta_ct wow animate__animated animate__fadeInLeft">
+                    <figure class="tarjeta_img">
+                        <img src="imagenes/icon_ct.png" alt="">
+                    </figure>
+                    <div class="tarjeta_texto">
+                        <h3>Expert Installation</h3>
+                        <br>
+                        <p>Complete setup for bathrooms,
+                            kitchens, and drainage systems using
+                            high-quality fittings.</p>
+                    </div>
+                </article>
+                <article class="tarjeta_ct wow animate__animated animate__fadeInUp">
+                    <figure class="tarjeta_img">
+                        <img src="imagenes/icon_ct2.png" alt="">
+                    </figure>
+                    <div class="tarjeta_texto">
+                        <h3>Indoor Quality</h3>
+                        <br>
+                        <p>We ensure premium indoor plumbing
+                            work that prevents leaks and keeps your
+                            home damp-free.</p>
+                    </div>
+                </article>
+                <article class="tarjeta_ct wow animate__animated animate__fadeInRight">
+                    <figure class="tarjeta_img">
+                        <img src="imagenes/icon_ct3.png" alt="">
+                    </figure>
+                    <div class="tarjeta_texto">
+                        <h3>Smart Technicians</h3>
+                        <br>
+                        <p>Our technicians use advanced sensors
+                            and modern tools for precision and
+                            faster repairs.</p>
+                    </div>
+                </article>
+                <article class="tarjeta_ct wow animate__animated animate__fadeInLeft">
+                    <figure class="tarjeta_img">
+                        <img src="imagenes/icon_ct4.png" alt="">
+                    </figure>
+                    <div class="tarjeta_texto">
+                        <h3>Professional Team</h3>
+                        <br>
+                        <p>Certified plumbers dedicated to
+                            delivering high-standard service with a
+                            professional approach.</p>
+                    </div>
+                </article>
+                <article class="tarjeta_ct wow animate__animated animate__fadeInUp">
+                    <figure class="tarjeta_img">
+                        <img src="imagenes/icon_ct5.png" alt="">
+                    </figure>
+                    <div class="tarjeta_texto">
+                        <h3>No Work No Fee</h3>
+                        <br>
+                        <p>Customer satisfaction is our priority. If
+                            we can't fix the issue, you don't have to
+                            pay anything.</p>
+                    </div>
+                </article>
+                <article class="tarjeta_ct wow animate__animated animate__fadeInRight">
+                    <figure class="tarjeta_img">
+                        <img src="imagenes/icon_ct6.png" alt="">
+                    </figure>
+                    <div class="tarjeta_texto">
+                        <h3>24/7 Support</h3>
+                        <br>
+                        <p>Emergency plumbing service available
+                            day and night to handle bursts, leaks,
+                            and clogs.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="contenedor_servicios ancho">
+            <div class="contenedor_titulo centrar wow animate__animated animate__fadeInDown">
+                <h3>LISTING</h3>
+                <h2>Our <span>Services</span></h2>
+                <br>
+                <p>We provide comprehensive plumbing solutions with a focus on reliability and long-
+                    term durability. Our expert team is equipped to handle any challenge, big or small..</p>
+            </div>
+            <div class="servicios_contenido margen">
+                <article class="servicios_video">
+                    <video id="video" controls>
+                        <source src="imagenes/video_servicios.mp4" type="video/mp4">
+                    </video>
+                </article>
+                <article class="servicios_texto">
+                    <h2>24/7 Emergency Response</h2>
+                    <br>
+                    <p>Plumbing disasters don't wait for business hours. Whether it's a burst pipe in the
+                        middle of the night or a major sewage backup, our emergency team is ready 24/7.
+                        We arrive quickly with all the necessary tools to minimize damage to your
+                        property.</p>
+                    <a href="#" class="btn_leer" id="boton_modal">CALL EMERGENCY</a>
+                </article>
+            </div>
+        </section>
+
+        <section class="contenedor_soluciones" id="soluciones">
+            <div class="contenedor_titulo centrar ancho wow animate__animated animate__fadeInDown">
+                <h3>SERVICES</h3>
+                <h2>Expert <span>Solutions</span></h2>
+                <br>
+                <p>We provide high-end plumbing technical support and installations. From pipeline architecture to minor
+                    repairs, we ensure your water systems are efficient.</p>
+            </div>
+            <div class="soluciones_contenido ancho">
+                <div class="soluciones_tarjetas wow animate__animated animate__fadeInLeft">
+                    <article class="sl_tarjeta">
+                        <h3><i class="fa-solid fa-water"></i> Water Pipeline</h3>
+                        <br>
+                        <p>Complete installation and management of main water lines with durable, corrosion-resistant
+                            materials.</p>
+                    </article>
+                    <br>
+                    <article class="sl_tarjeta">
+                        <h3><i class="fa-solid fa-faucet-drip"></i> Leak Detection</h3>
+                        <br>
+                        <p>Advanced thermal imaging and acoustic sensors to find and fix hidden leaks without damaging
+                            your walls.</p>
+                    </article>
+                    <br>
+                    <article class="sl_tarjeta">
+                        <h3><i class="fa-solid fa-shower"></i> Drain Repair</h3>
+                        <br>
+                        <p>Quick and effective clearing of clogged drains and professional repair of damaged sewer
+                            lines.</p>
+                    </article>
+                </div>
+                <div class="soluciones_carusel wow animate__animated animate__fadeInUp" id="carousel">
+                    <div id="slide-container">
+                        <article class="slide" data-slideIndex="0">
+                            <img src="imagenes/proyectos_foto2.jpg" alt="">
+                        </article>
+                        <article class="slide" data-slideIndex="1">
+                            <img src="imagenes/proyectos_foto5.jpg" alt="">
+                        </article>
+                    </div>
+
+                    <div class="slide-indicators">
+                        <div class="slide-indicator active"></div>
+                        <div class="slide-indicator"></div>
+                    </div>
+                </div>
+                <div class="soluciones_tarjetas wow animate__animated animate__fadeInRight">
+                    <article class="sl_tarjeta">
+                        <h3><i class="fa-solid fa-screwdriver-wrench"></i> Plumbing Repair</h3>
+                        <br>
+                        <p>Fixing faucets, toilets, and showers with high-quality replacement parts for long-lasting
+                            results.</p>
+                    </article>
+                    <br>
+                    <article class="sl_tarjeta">
+                        <h3><i class="fa-solid fa-gears"></i> Smart Systems</h3>
+                        <br>
+                        <p>Installation of automated water pressure regulators and smart shut-off valves for modern
+                            homes.</p>
+                    </article>
+                    <br>
+                    <article class="sl_tarjeta">
+                        <h3><i class="fa-solid fa-wrench"></i> Upgrades</h3>
+                        <br>
+                        <p>Upgrading old galvanized pipes to modern PEX or Copper systems to improve water quality and
+                            flow.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="contenedor_proyectos ancho" id="proyectos">
+            <div class="contenedor_titulo centrar wow animate__animated animate__fadeInDown">
+                <h3>GALLERY</h3>
+                <h2>Our <span>Projects</span></h2>
+                <br>
+                <p>Explore our recent work, ranging from complex commercial pipeline installations to
+                    quick residential repairs. We take pride in every leak we fix and every system.</p>
+            </div>
+            <div class="proyectos_botones">
+                <ul class="lista_prbotones">
+                    <li><a href="#">All Projects</a></li>
+                    <li><a href="#">Plumbing Repair</a></li>
+                    <li><a href="#">Emergency Fix</a></li>
+                    <li><a href="#">Pipeline Setup</a></li>
+                    <li><a href="#">Maintenance</a></li>
+                </ul>
+            </div>
+            <div class="proyectos_fotos">
+                <article class="pr_foto wow animate__animated animate__fadeInLeft">
+                    <figure>
+                        <img src="imagenes/proyectos_foto1.jpg" alt="">
+                    </figure>
+                    <div class="pr_info">
+                        <i class="fa-solid fa-plus"></i>
+                        <h3>Burst Pipe Fix</h3>
+                    </div>
+                </article>
+                <article class="pr_foto wow animate__animated animate__fadeInUp">
+                    <figure>
+                        <img src="imagenes/proyectos_foto2.jpg" alt="">
+                    </figure>
+                    <div class="pr_info">
+                        <i class="fa-solid fa-plus"></i>
+                        <h3>Burst Pipe Fix</h3>
+                    </div>
+                </article>
+                <article class="pr_foto wow animate__animated animate__fadeInRight">
+                    <figure>
+                        <img src="imagenes/proyectos_foto3.jpg" alt="">
+                    </figure>
+                    <div class="pr_info">
+                        <i class="fa-solid fa-plus"></i>
+                        <h3>Burst Pipe Fix</h3>
+                    </div>
+                </article>
+                <article class="pr_foto wow animate__animated animate__fadeInLeft">
+                    <figure>
+                        <img src="imagenes/proyectos_foto4.jpg" alt="">
+                    </figure>
+                    <div class="pr_info">
+                        <i class="fa-solid fa-plus"></i>
+                        <h3>Burst Pipe Fix</h3>
+                    </div>
+                </article>
+                <article class="pr_foto wow animate__animated animate__fadeInUp">
+                    <figure>
+                        <img src="imagenes/proyectos_foto5.jpg" alt="">
+                    </figure>
+                    <div class="pr_info">
+                        <i class="fa-solid fa-plus"></i>
+                        <h3>Burst Pipe Fix</h3>
+                    </div>
+                </article>
+                <article class="pr_foto wow animate__animated animate__fadeInRight">
+                    <figure>
+                        <img src="imagenes/noticias.jpg" alt="">
+                    </figure>
+                    <div class="pr_info">
+                        <i class="fa-solid fa-plus"></i>
+                        <h3>Burst Pipe Fix</h3>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="contenedor_noticias" id="blog">
+            <div class="contenedor_titulo centrar ancho wow animate__animated animate__fadeInDown">
+                <h3>NEWS</h3>
+                <h2>Expert <span>Insights</span></h2>
+                <br>
+                <p>Stay updated with the latest plumbing tips, maintenance guides, and company
+                    news to keep your home systems running smoothly.</p>
+            </div>
+            <div class="noticias_contenido ancho">
+                <article class="noticias_comentarios">
+                    <div class="noticia_com">
+                        <div class="noticia_iconos">
+                            <span><i class="fa-regular fa-calendar"></i> Feb 15, 2026</span>
+                            <span><i class="fa-regular fa-comment"></i> 12</span>
+                            <span><i class="fa-regular fa-eye"></i> 450</span>
+                        </div>
+                        <br>
+                        <h3>Why you should never ignore a slow-draining sink.</h3>
+                    </div>
+                    <div class="noticia_com">
+                        <div class="noticia_iconos">
+                            <span><i class="fa-regular fa-calendar"></i> Feb 10, 2026</span>
+                            <span><i class="fa-regular fa-comment"></i> 08</span>
+                            <span><i class="fa-regular fa-eye"></i> 320</span>
+                        </div>
+                        <br>
+                        <h3>How to protect your outdoor pipes from freezing this winter.</h3>
+                    </div>
+                    <div class="noticia_com">
+                        <div class="noticia_iconos">
+                            <span><i class="fa-regular fa-calendar"></i> Jan 28, 2026</span>
+                            <span><i class="fa-regular fa-comment"></i> 15</span>
+                            <span><i class="fa-regular fa-eye"></i> 580</span>
+                        </div>
+                        <br>
+                        <h3>5 signs your water heater is about to fail.</h3>
+                    </div>
+                </article>
+                <article class="noticias_imagen">
+                    <figure>
+                        <img src="imagenes/noticias.jpg" alt="">
+                    </figure>
+                    <div class="noticia_iconos">
+                        <span><i class="fa-regular fa-calendar"></i> Feb 22, 2026</span>
+                        <span><i class="fa-regular fa-comment"></i> 24</span>
+                        <span><i class="fa-regular fa-eye"></i> 1.1k</span>
+                    </div>
+                    <br>
+                    <h3>24/7 Emergency Repairs: Why speed matters.</h3>
+                    <br>
+                    <p>Water damage can cost thousands in minutes. Our team explains how rapid response saves your
+                        property and your wallet.</p>
+                </article>
+                <article class="noticias_imagen">
+                    <figure>
+                        <img src="imagenes/noticias2.jpg" alt="">
+                    </figure>
+                    <div class="noticia_iconos">
+                        <span><i class="fa-regular fa-calendar"></i> Feb 20, 2026</span>
+                        <span><i class="fa-regular fa-comment"></i> 19</span>
+                        <span><i class="fa-regular fa-eye"></i> 890</span>
+                    </div>
+                    <br>
+                    <h3>The future of smart plumbing in modern homes.</h3>
+                    <br>
+                    <p>From leak-detecting sensors to touchless faucets, discover the tech that is revolutionizing
+                        residential water systems.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="contenedor_acordeon ancho">
+            <div class="contenedor_titulo margen centrar wow animate__animated animate__fadeInDown">
+                <h3>QUESTIONS</h3>
+                <h2>Frequently Asked <span>Questions</span></h2>
+                <br>
+                <p>Find quick answers about our plumbing services, emergency response, and maintenance plans.</p>
+            </div>
+            <article class="acordeon">
+                <div class="acordeon_titulo">
+                    <h2><i class="fa-solid fa-clock"></i> Do you offer 24/7 emergency plumbing?</h2>
+                    <i class="fa-solid fa-angle-down flecha"></i>
+                </div>
+                <div class="acordeon_texto">
+                    <p>Yes, our certified technicians are available 24/7 for burst pipes, severe leaks, and urgent
+                        repairs.</p>
+                </div>
+            </article>
+            <article class="acordeon">
+                <div class="acordeon_titulo">
+                    <h2><i class="fa-solid fa-file-invoice-dollar"></i> How can I request a free quote?</h2>
+                    <i class="fa-solid fa-angle-down flecha"></i>
+                </div>
+                <div class="acordeon_texto">
+                    <p>You can fill out our online quote form or click any "Get A Quote" button to receive an estimate
+                        quickly.</p>
+                </div>
+            </article>
+            <article class="acordeon">
+                <div class="acordeon_titulo">
+                    <h2><i class="fa-solid fa-shield-halved"></i> Are your plumbing repairs guaranteed?</h2>
+                    <i class="fa-solid fa-angle-down flecha"></i>
+                </div>
+                <div class="acordeon_texto">
+                    <p>All our installations and repairs use high-quality materials and include a full service
+                        warranty.</p>
+                </div>
+            </article>
+            <article class="acordeon">
+                <div class="acordeon_titulo">
+                    <h2><i class="fa-solid fa-location-dot"></i> What areas do you cover?</h2>
+                    <i class="fa-solid fa-angle-down flecha"></i>
+                </div>
+                <div class="acordeon_texto">
+                    <p>We serve both residential homes and commercial properties across the entire city and nearby
+                        areas.</p>
+                </div>
+            </article>
+        </section>
+
+        <section class="contenedor_opiniones ancho">
+            <div class="contenedor_titulo margen centrar wow animate__animated animate__fadeInDown">
+                <h3>TESTIMONIAL</h3>
+                <h2>Client <span>Reviews</span></h2>
+                <br>
+                <p>Don't just take our word for it. Here is what our satisfied customers have to say about
+                    our professional plumbing services and expert team.</p>
+            </div>
+            <div class="opiniones_tarjetas">
+                <article class="op_tarjeta wow animate__animated animate__fadeInLeft">
+                    <figure class="op_imagen">
+                        <img src="imagenes/op1.jpg" alt="">
+                    </figure>
+                    <div class="triangulo"></div>
+                    <div class="op_contenido">
+                        <div class="op_icono">
+                            <i class="fa-solid fa-quote-left"></i>
+                        </div>
+                        <div class="op_texto">
+                            <h3>Md.Abdul Hamid</h3>
+                            <p>"The team was incredibly professional. They fixed a major pipe
+                                burst in the middle of the night and saved my basement from
+                                flooding. Highly recommended!"</p>
+                        </div>
+
+                    </div>
+                </article>
+                <article class="op_tarjeta wow animate__animated animate__fadeInRight">
+                    <figure class="op_imagen">
+                        <img src="imagenes/op2.jpg" alt="">
+                    </figure>
+                    <div class="triangulo"></div>
+                    <div class="op_contenido">
+                        <div class="op_icono">
+                            <i class="fa-solid fa-quote-left"></i>
+                        </div>
+                        <div class="op_texto">
+                            <h3>Md.Abdul Basit</h3>
+                            <p>"Excellent service for our warehouse renovation. They designed a
+                                complex pipeline system that works perfectly. Their attention to
+                                detail is unmatched."</p>
+                        </div>
+
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="contenedor_soporte" id="soporte">
+            <article class="soporte_texto ancho">
+                <h2>Reliable <span>Plumbing</span> Support &
+                    Professional Home
+                    Maintenance</h2>
+                <p>Don't let a leak turn into a disaster. Our expert technicians are ready to provide fast,
+                    effective solutions for all your residential and commercial plumbing needs, 24/7.</p>
+                <a href="#" class="btn_soporte_tel"><i class="fa-solid fa-phone-volume"></i> +77(1234) 69813</a>
+                <span class="soporte_or">OR</span>
+                <a href="#" class="btn_soporte" id="boton_modal2">GET A QUOTE</a>
+            </article>
+        </section>
+
+        <section class="contenedor_expertos_fondo" id="expertos">
+            <div class="contenedor_expertos ancho">
+                <div class="contenedor_titulo margen centrar wow animate__animated animate__fadeInDown">
+                    <h3>TEAM</h3>
+                    <h2>Meet Our <span>Experts</span></h2>
+                    <br>
+                    <p>Our team consists of certified professionals dedicated to providing high-quality
+                        plumbing solutions. With years of hands-on experience, we get the job done.</p>
+                </div>
+                <div class="tarjetas_expertos">
+                    <article class="tarjeta_exp wow animate__animated animate__fadeInLeft">
+                        <figure>
+                            <img src="imagenes/experto1.png" alt="">
+                        </figure>
+                        <div class="experto_info">
+                            <span class="experto_mas"><i class="fa-solid fa-plus"></i></span>
+
+                            <div class="experto_redes">
+                                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                                <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                                <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                            </div>
+                            <h3>Abdul Hamid</h3>
+                            <br>
+                            <p>MASTER PLUMBER</p>
+                        </div>
+                    </article>
+                    <article class="tarjeta_exp wow animate__animated animate__fadeInLeft">
+                        <figure>
+                            <img src="imagenes/experto2.png" alt="">
+                        </figure>
+                        <div class="experto_info">
+                            <span class="experto_mas"><i class="fa-solid fa-plus"></i></span>
+
+                            <div class="experto_redes">
+                                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                                <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                                <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                            </div>
+                            <h3>Abdul Malik</h3>
+                            <br>
+                            <p>HVAC SPECIALIST</p>
+                        </div>
+                    </article>
+                    <article class="tarjeta_exp wow animate__animated animate__fadeInRight">
+                        <figure>
+                            <img src="imagenes/experto3.png" alt="">
+                        </figure>
+                        <div class="experto_info">
+                            <span class="experto_mas"><i class="fa-solid fa-plus"></i></span>
+
+                            <div class="experto_redes">
+                                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                                <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                                <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                            </div>
+                            <h3>Abdul Basit</h3>
+                            <br>
+                            <p>HEATING ENGINEER</p>
+                        </div>
+                    </article>
+                    <article class="tarjeta_exp wow animate__animated animate__fadeInRight">
+                        <figure>
+                            <img src="imagenes/experto4.png" alt="">
+                        </figure>
+                        <div class="experto_info">
+                            <span class="experto_mas"><i class="fa-solid fa-plus"></i></span>
+
+                            <div class="experto_redes">
+                                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                                <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                                <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                            </div>
+                            <h3>Abdul Majid</h3>
+                            <br>
+                            <p>PROJECT MANAGER</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="contenedor_herramientas ancho">
+            <figure>
+                <img src="imagenes/herramientas1.jpg" alt="">
+            </figure>
+            <figure>
+                <img src="imagenes/herramientas.jpg" alt="">
+            </figure>
+            <figure>
+                <img src="imagenes/herramientas2.jpg" alt="">
+            </figure>
+            <figure>
+                <img src="imagenes/herramientas3.jpg" alt="">
+            </figure>
+            <figure>
+                <img src="imagenes/herramientas4.jpg" alt="">
+            </figure>
+        </section>
+    </main>
+    <footer class="contenedor_piepagina" id="piepagina">
+        <div class="fondo_griscl">
+            <div class="contacto_piepagina ancho">
+                <div class="tarjeta_piepagina">
+                    <div class="tp_icono"><i class="fa-regular fa-house"></i></div>
+                    <div class="tp_texto">
+                        <h3>Your Location</h3>
+                        <p>Grafton, Dublin.</p>
+                    </div>
+                </div>
+                <div class="tarjeta_piepagina">
+                    <div class="tp_icono"><i class="fa-solid fa-phone-volume"></i></div>
+                    <div class="tp_texto">
+                        <h3>Call us</h3>
+                        <p>+135 (773) 321 4442</p>
+                    </div>
+                </div>
+                <div class="tarjeta_piepagina">
+                    <div class="tp_icono"><i class="fa-regular fa-envelope"></i></div>
+                    <div class="tp_texto">
+                        <h3>Mail Us</h3>
+                        <p>demo@example.com</p>
+                    </div>
+                </div>
+                <div class="tarjeta_piepagina">
+                    <div class="tp_icono"><i class="fa-regular fa-clock"></i></div>
+                    <div class="tp_texto">
+                        <h3>Sun-Fri</h3>
+                        <p>9.00-5.00</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="fondo_grisoc">
+            <div class="contenido_piepagina ancho">
+                <div class="sobre_piepagina">
+                    <div class="contenido_titulo">
+                        <h3>About Company</h3>
+                        <div class="contenido_decoracion">
+                            <div class="circulo_dorado"></div>
+                            <div class="linea_dorada"></div>
+                        </div>
+                    </div>
+                    <p>Our team consists of certified professionals
+                        dedicated to providing high-quality plumbing
+                        solutions. With years of hands-on experience.</p>
+                    <br>
+                    <h3>Follow Us</h3>
+                    <br>
+                    <div class="sobre_redes">
+                        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#"><i class="fa-solid fa-basketball"></i></a>
+                        <a href="#"><i class="fa-brands fa-square-behance"></i></a>
+                        <a href="#"><i class="fa-brands fa-square-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="enlaces_piepagina">
+                    <div class="contenido_titulo">
+                        <h3>Quick Links</h3>
+                        <div class="contenido_decoracion">
+                            <div class="circulo_dorado"></div>
+                            <div class="linea_dorada"></div>
+                        </div>
+                    </div>
+                    <ul class="lista_piepagina">
+                        <li><a href="#"><i class="fa-solid fa-play"></i> Get Started</a></li>
+                        <li><a href="#"><i class="fa-solid fa-play"></i> Our Team</a></li>
+                        <li><a href="#"><i class="fa-solid fa-play"></i> About Us</a></li>
+                        <li><a href="#"><i class="fa-solid fa-play"></i> Need Helps</a></li>
+                        <li><a href="#"><i class="fa-solid fa-play"></i> Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="servicios_piepagina">
+                    <div class="contenido_titulo">
+                        <h3>Our Service</h3>
+                        <div class="contenido_decoracion">
+                            <div class="circulo_dorado"></div>
+                            <div class="linea_dorada"></div>
+                        </div>
+
+                    </div>
+                    <ul class="lista_piepagina">
+                        <li><a href="#"><i class="fa-solid fa-play"></i> Our Faq</a></li>
+                        <li><a href="#"><i class="fa-solid fa-play"></i> Our Service</a></li>
+                        <li><a href="#"><i class="fa-solid fa-play"></i> Our Course</a></li>
+                        <li><a href="#"><i class="fa-solid fa-play"></i> Site Map</a></li>
+                        <li><a href="#"><i class="fa-solid fa-play"></i> Our News</a></li>
+                    </ul>
+                </div>
+                <div class="galleria_piepagina">
+                    <div class="contenido_titulo">
+                        <h3>Our Gallery</h3>
+                        <div class="contenido_decoracion">
+                            <div class="circulo_dorado"></div>
+                            <div class="linea_dorada"></div>
+                        </div>
+                        <div class="piepagina_fotos">
+                            <a data-fancybox="gallery" data-src="imagenes/galeriafooter.jpg"
+                                data-caption="FOTO 1 GALERIA">
+                                <figure><img src="imagenes/galeriafooter.jpg" alt=""></figure>
+                            </a>
+                            <a data-fancybox="gallery" data-src="imagenes/galeriafooter2.jpg"
+                                data-caption="FOTO 2 GALERIA">
+                                <figure><img src="imagenes/galeriafooter2.jpg" alt=""></figure>
+                            </a>
+                            <a data-fancybox="gallery" data-src="imagenes/galeriafooter3.jpg"
+                                data-caption="FOTO 3 GALERIA">
+                                <figure><img src="imagenes/galeriafooter3.jpg" alt=""></figure>
+                            </a>
+                            <a data-fancybox="gallery" data-src="imagenes/galeriafooter4.jpg"
+                                data-caption="FOTO 4 GALERIA">
+                                <figure><img src="imagenes/galeriafooter4.jpg" alt=""></figure>
+                            </a>
+                            <a data-fancybox="gallery" data-src="imagenes/galeriafooter5.jpg"
+                                data-caption="FOTO 5 GALERIA">
+                                <figure><img src="imagenes/galeriafooter5.jpg" alt=""></figure>
+                            </a>
+                            <a data-fancybox="gallery" data-src="imagenes/galeriafooter6.jpg"
+                                data-caption="FOTO 6 GALERIA">
+                                <figure><img src="imagenes/galeriafooter6.jpg" alt=""></figure>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="barra_inferior">
+            <h3>©Copyright - All Right Reserved.Designed <i class="fa-regular fa-heart"></i> by Mudhill</h3>
+        </div>
+    </footer>
+    <section id="modal" class="fondomodal">
+        <div class="contenidomodal">
+            <i id="cerrar_modal" class="cerrarmodal fas fa-times-circle"></i>
+            <form action="#" method="post" class="formulario_contacto" id="form_modal" novalidate>
+                <h2>Get A Free Quote</h2>
+                <br>
+                <div class="formulario_fila">
+                    <input type="text" id="nombre_modal" name="nombre" placeholder="Your Name" required>
+                    <input type="email" id="correo_modal" name="correo" placeholder="Email Address" required>
+                </div>
+                <div class="formulario_fila">
+                    <input type="tel" id="telefono_modal" name="telefono" placeholder="Phone Number" required>
+                    <input type="date" id="fecha_modal" name="fecha" required>
+                </div>
+                <textarea id="mensaje_modal" name="mensaje" rows="5" placeholder="Describe your plumbing issue..."
+                    required></textarea>
+                <button type="submit" class="btn_enviar">SEND REQUEST</button>
+            </form>
+        </div>
+    </section>
+    <script src="carousel.js"></script>
+    <script>
+        //Galeria Fancybox
+        Fancybox.bind('[data-fancybox="gallery"]', {});
+        //Animaciones WOW.js
+        new WOW().init();
+        /*Slider con flechas*/
+        $(function () {
+            $("#slider_portada").responsiveSlides({
+                auto: false,
+                pager: false,
+                nav: true,
+                speed: 500,
+                namespace: "callbacks",
+                prevText: '<i class="fa-solid fa-arrow-left-long"></i>',
+                nextText: '<i class="fa-solid fa-arrow-right-long"></i>'
+            });
+        });
+        /*Menu hamburguesa*/
+        $('#iconomenu').click(function () {
+            $('#cajamenu').slideToggle();
+        });
+
+        /*Modal*/
+        $("#boton_modal, #boton_modal2, #boton_modal3, #boton_modal4").click(function (e) {
+            e.preventDefault();
+            $("#modal").addClass("mostrar");
+        });
+
+        $("#cerrar_modal").click(function () {
+            $("#modal").removeClass("mostrar");
+        });
+
+        window.onclick = function (event) {
+            if (event.target == modal) {
+                $("#modal").removeClass("mostrar");
+            }
+        };
+
+        document.addEventListener('keydown', function (event) {
+            if (event.key === 'Escape') {
+                $("#modal").removeClass("mostrar");
+            }
+        });
+
+        /*Validacion del formulario*/
+        function validarFormulario(formId, nombreId, correoId, telefonoId, fechaId, mensajeId) {
+            var form = document.getElementById(formId);
+            form.addEventListener("submit", function (e) {
+                e.preventDefault();
+                var nombre = document.getElementById(nombreId).value.trim();
+                var correo = document.getElementById(correoId).value.trim();
+                var telefono = document.getElementById(telefonoId).value.trim();
+                var fecha = document.getElementById(fechaId).value.trim();
+                var mensaje = document.getElementById(mensajeId).value.trim();
+
+                if (nombre === "" || correo === "" || telefono === "" || fecha === "" || mensaje === "") {
+                    alert("Por favor, completa todos los campos.");
+                    return;
+                }
+                if (!correo.includes("@")) {
+                    alert("Por favor, ingresa un correo valido.");
+                    return;
+                }
+                if (isNaN(telefono) || telefono.length < 10) {
+                    alert("Por favor, ingresa un numero de telefono valido.");
+                    return;
+                }
+
+                alert("Solicitud enviada correctamente.");
+                form.reset();
+                $("#modal").removeClass("mostrar");
+            });
+        }
+
+        validarFormulario("form_contacto", "nombre", "correo", "telefono", "fecha", "mensaje");
+        validarFormulario("form_modal", "nombre_modal", "correo_modal", "telefono_modal", "fecha_modal", "mensaje_modal");
+
+        /*Acordeon*/
+        $(".acordeon_titulo").click(function () {
+            var t = $(this);
+            var tp = t.next();
+            tp.slideToggle();
+            t.find(".flecha").toggleClass("rotarflecha");
+        });
+    </script>
+</body>
+
+</html>
